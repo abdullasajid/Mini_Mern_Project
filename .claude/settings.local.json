@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm -rf /home/abdullah/Documents/Complete_Backend/node_modules)",
+      "Bash(rm /home/abdullah/Documents/Complete_Backend/package.json)",
+      "Bash(rm /home/abdullah/Documents/Complete_Backend/package-lock.json)"
+    ]
+  }
+}
